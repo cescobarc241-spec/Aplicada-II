@@ -1,0 +1,92 @@
+*{
+    font-family: "segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+			background-color: #C7A499;
+		}
+        P{ 
+            font-size: 16px;
+        }
+        h2, h3, h4{
+            color: brown;
+        }
+		#cabecera{
+			background-color: #ED744A;
+
+		}
+		#cabecera nav ul{
+			list-style: none;
+			display: flex;
+			padding-left: 5px;
+		}
+		
+		#cabecera nav ul li a{
+			color: white;
+			text-decoration: none;
+			letter-spacing: 0.5px;
+			padding-right: 5px;
+			
+
+		}
+		#cabecera nav ul li a:hover{
+			opacity: 0.5;
+			color: black;
+		}
+		#recordatorio a:visited{
+			color: silver;
+		}
+		#recordatorio a:link{
+			color: orange;
+		}
+
+		.parrafo{
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 15px;	
+		}
+
+		#recordatorio{
+			margin-top: 10px;
+			border: 2px solid #f6d338;
+			background-color: #FFF2C9;
+			font-style: italic;
+			border-left: 5px solid #ED744a;
+			border-radius: 10px;
+
+
+		}
+		#recordatorio p, #recordatorio h3{
+			font-weight: bold;
+			text-align: center;
+		}
+		.titulo{
+			background-color: #ED744A;
+		}
+
+		main >h1{
+			font-weight: 800;
+		}
+		p+img{
+			max-width: 128px;
+		}
+
+		input[name = "nombre"] {
+		color : blue;
+		}
+
+		h1:hover{
+			color: red;
+		}
+
+		#tabla{
+			border-collapse: collapse;
+			border: 1px solid white;
+		}
+		#tabla thead{
+			background-color: #ED744A;
+			color: white;
+		}
+
+		footer{
+			background-color: black;
+			height: 30px;
+		}

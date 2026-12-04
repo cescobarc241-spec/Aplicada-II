@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CHASQUILLACTA | Ingeniería de Sonido y Eventos</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css" />
+    <style>
+   
+      .hero-sonido {
+        background: radial-gradient(circle at top right, #3a2e08 0%, #121417 65%);
+        border-bottom: 1px solid #2b3035;
+      }
+      .ecualizador-barra {
+        height: 4px;
+        background: linear-gradient(90deg, #ffc107, #fd7e14, #dc3545);
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <div class="ecualizador-barra"></div>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom border-secondary-subtle">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="logo-chasquillacta.jpeg" alt="Logo Chasquillacta" height="45" class="rounded-2">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navChasquillacta">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navChasquillacta">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#equipos">Catálogo de Equipos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tarifas">Tarifas y Paquetes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#taller">Taller Técnico</a></li>
+          </ul>
+          <a href="#reserva" class="btn btn-warning fw-bold ms-lg-3 text-dark">Reservar Fecha</a>
+        </div>
+      </div>
+    </nav>
+
+    <header id="inicio" class="hero-sonido py-5">
+      <div class="container py-3">
+        <div class="row align-items-center g-4">
+
+          <div class="col-12 col-lg-7">
+            <span class="badge rounded-pill text-bg-warning text-dark fw-semibold mb-3 px-3 py-2">
+              ⚡ Sonido Profesional · Alquiler y Soporte Técnico
+            </span>
+            <h1 class="display-4 fw-bold text-white mb-3">
+              Hacemos que tu evento suene con <span class="text-warning">potencia y claridad</span>
+            </h1>
+            <p class="lead text-secondary mb-4">
+              En <strong>CHASQUILLACTA</strong> equipamos conciertos, eventos corporativos y celebraciones con sistemas Line Array, consolas digitales y mantenimiento electrónico especializado.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#tarifas" class="btn btn-warning btn-lg fw-bold text-dark px-4">
+                Ver Paquetes de Alquiler
+              </a>
+              <a href="#taller" class="btn btn-outline-light btn-lg px-4">
+                Servicio de Mantenimiento
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="p-4 rounded-4 bg-black bg-opacity-50 border border-secondary">
+              <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-3 mb-3">
+                <span class="text-warning fw-bold small text-uppercase">● Estado del Sistema</span>
+                <span class="badge text-bg-success">Disponible 2026</span>
+              </div>
+              <div class="row text-center g-3">
+                <div class="col-6">
+                  <div class="p-3 rounded-3 bg-dark border border-secondary-subtle">
+                    <h3 class="fw-bold text-warning mb-0">+15,000 W</h3>
+                    <small class="text-secondary">Potencia RMS lista</small>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 rounded-3 bg-dark border border-secondary-subtle">
+                    <h3 class="fw-bold text-white mb-0">24 / 7</h3>
+                    <small class="text-secondary">Soporte en vivo</small>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="p-3 rounded-3 bg-dark border border-secondary-subtle text-start">
+                    <small class="text-warning d-block fw-semibold">Marcas con las que trabajamos:</small>
+                    <span class="text-light small">JBL · Yamaha · Shure · QSC · Behringer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </header>
+    <main class="container my-5">
+      
+      <!-- SECCIÓN A: CATÁLOGO DE EQUIPOS EN ALQUILER -->
+      <section id="equipos" class="mb-5">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 border-bottom border-secondary pb-3">
+          <div>
+            <span class="text-warning text-uppercase fw-bold small">Inventario Profesional</span>
+            <h2 class="fw-bold text-white mb-0">Equipos Disponibles para Alquiler</h2>
+          </div>
+          <p class="text-secondary small mb-0 mt-2 mt-md-0">Todos los equipos incluyen cableado balanceado y pedestales.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Equipo 1 -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 bg-dark border-secondary rounded-4">
+              <div class="card-header bg-black bg-opacity-50 border-secondary d-flex justify-content-between align-items-center py-3">
+                <span class="badge text-bg-warning text-dark">Line Array / PA</span>
+                <small class="text-secondary">2,000W RMS</small>
+              </div>
+              <div class="card-body">
+                <h4 class="card-title text-white fw-bold">Sistemas de Sonido Aéreo y Subwoofers</h4>
+                <p class="card-text text-secondary small">
+                  Cajas acústicas activas de 15" y bajos dobles de 18" para cobertura uniforme en exteriores, plazas y conciertos.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-secondary-subtle text-warning small">
+                Ideal para: Conciertos, festivales y eventos masivos
+              </div>
+            </div>
+          </div>
+
+          <!-- Equipo 2 -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 bg-dark border-secondary rounded-4">
+              <div class="card-header bg-black bg-opacity-50 border-secondary d-flex justify-content-between align-items-center py-3">
+                <span class="badge text-bg-info text-dark">Mezcla Digital</span>
+                <small class="text-secondary">32 Canales</small>
+              </div>
+              <div class="card-body">
+                <h4 class="card-title text-white fw-bold">Consolas Digitales y Procesadores</h4>
+                <p class="card-text text-secondary small">
+                  Mezcladoras con control inalámbrico por tablet, ecualización paramétrica, efectos integrados y cajas de escenario (Stagebox).
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-secondary-subtle text-info small">
+                Ideal para: Bandas en vivo, orquestas y conferencias
+              </div>
+            </div>
+          </div>
+
+          <!-- Equipo 3 -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 bg-dark border-secondary rounded-4">
+              <div class="card-header bg-black bg-opacity-50 border-secondary d-flex justify-content-between align-items-center py-3">
+                <span class="badge text-bg-success">Microfonía UHF</span>
+                <small class="text-secondary">Inalámbricos</small>
+              </div>
+              <div class="card-body">
+                <h4 class="card-title text-white fw-bold">Micrófonos y Monitoreo In-Ear</h4>
+                <p class="card-text text-secondary small">
+                  Sets de micrófonos inalámbricos de mano, vincha, solaperos y kits de microfonía completa para batería e instrumentos.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-secondary-subtle text-success small">
+                Ideal para: Maestros de ceremonia, cantantes y ponencias
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN B: TALLER DE MANTENIMIENTO Y REPARACIÓN -->
+      <section id="taller" class="p-4 p-lg-5 rounded-4 bg-black bg-opacity-50 border border-secondary">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-6">
+            <span class="badge text-bg-warning text-dark mb-2">Servicio Técnico Especializado</span>
+            <h2 class="fw-bold text-white mb-3">Taller de Mantenimiento y Reparación de Audio</h2>
+            <p class="text-secondary mb-4">
+              ¿Tienes parlantes distorsionados, consolas con fallas de canal o amplificadores que no encienden? Nuestro laboratorio electrónico recupera la fidelidad original de tus equipos.
+            </p>
+            
+            <!-- Lista estructurada (List Group) -->
+            <ul class="list-group list-group-flush rounded-3 border border-secondary">
+              <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                <span>🔧 Rebobinado y reconado de parlantes</span>
+                <span class="badge bg-secondary">Repuestos originales</span>
+              </li>
+              <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                <span>⚡ Reparación de fuentes y amplificadores</span>
+                <span class="badge bg-secondary">Clase D / AB</span>
+              </li>
+              <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                <span>🎛️ Limpieza y calibración de consolas</span>
+                <span class="badge bg-secondary">Faders y potenciómetros</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="alert alert-warning border-warning mb-0 rounded-4 p-4" role="alert">
+              <h4 class="alert-heading fw-bold text-dark">🛠️ Diagnóstico Técnico en 24 Horas</h4>
+              <p class="text-dark mb-3">
+                Trae tus equipos a nuestro taller en <strong>CHASQUILLACTA</strong> o solicita recojo técnico. Entregamos presupuesto detallado antes de intervenir cualquier componente.
+              </p>
+              <hr class="border-dark opacity-25">
+              <p class="mb-0 small text-dark fw-semibold">
+                ✅ Garantía escrita de 6 meses en todas nuestras reparaciones y mantenimientos preventivos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECCIÓN C: TABLA DE PAQUETES Y TARIFAS -->
+      <section id="tarifas" class="mt-5">
+        <div class="mb-4">
+          <span class="text-warning text-uppercase fw-bold small">Planes a tu medida</span>
+          <h2 class="fw-bold text-white">Paquetes de Alquiler por Evento</h2>
+        </div>
+
+        <div class="table-responsive rounded-4 border border-secondary">
+          <table class="table table-dark table-hover align-middle mb-0">
+            <thead class="table-active text-warning">
+              <tr>
+                <th scope="col" class="py-3 ps-4">Paquete</th>
+                <th scope="col" class="py-3">Equipamiento Incluido</th>
+                <th scope="col" class="py-3">Aforo Ideal</th>
+                <th scope="col" class="py-3">Tarifa Referencial</th>
+                <th scope="col" class="py-3 pe-4 text-end">Disponibilidad</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="ps-4 text-white">Acústico / Conferencia</th>
+                <td class="text-secondary small">2 Parlantes activos 15" + Consola 8 ch + 2 Micrófonos inalámbricos</td>
+                <td>Hasta 80 personas</td>
+                <td class="fw-bold text-warning">S/ 350</td>
+                <td class="pe-4 text-end"><span class="badge text-bg-success">Disponible</span></td>
+              </tr>
+              <tr>
+                <th scope="row" class="ps-4 text-white">Fiesta / Recepción Pro</th>
+                <td class="text-secondary small">2 Parlantes 15" + 2 Subwoofers 18" + Consola digital + Operador</td>
+                <td>80 a 250 personas</td>
+                <td class="fw-bold text-warning">S/ 750</td>
+                <td class="pe-4 text-end"><span class="badge text-bg-warning text-dark">Pocas fechas</span></td>
+              </tr>
+              <tr>
+                <th scope="row" class="ps-4 text-white">Concierto / Estelar</th>
+                <td class="text-secondary small">Sistema Line Array + 4 Subwoofers + Monitores de piso + Microfonía completa</td>
+                <td>+300 personas</td>
+                <td class="fw-bold text-warning">S/ 1,600</td>
+                <td class="pe-4 text-end"><span class="badge text-bg-info text-dark">Previa reserva</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Botón disparador del Modal -->
+        <div id="reserva" class="d-flex flex-column flex-sm-row justify-content-between align-items-center bg-dark border border-secondary rounded-4 p-4 mt-4 gap-3">
+          <div>
+            <h5 class="text-white fw-bold mb-1">¿Necesitas una cotización personalizada o revisión técnica?</h5>
+            <p class="text-secondary small mb-0">Déjanos los datos de tu evento o equipo y te respondemos en menos de 1 hora.</p>
+          </div>
+          <button type="button" class="btn btn-warning btn-lg fw-bold text-dark px-4 flex-shrink-0" data-bs-toggle="modal" data-bs-target="#modalCotizacion">
+            Solicitar Cotización
+          </button>
+        </div>
+      </section>
+
+      <!-- VENTANA MODAL CON FORMULARIO DE CONTACTO -->
+      <div class="modal fade" id="modalCotizacion" tabindex="-1" aria-labelledby="modalCotizacionLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content bg-dark border-secondary">
+            <div class="modal-header border-secondary">
+              <h5 class="modal-title fw-bold text-warning" id="modalCotizacionLabel">🔊 Cotizar con CHASQUILLACTA</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label for="nombreCliente" class="form-label text-light small">Nombre o Empresa</label>
+                  <input type="text" class="form-control bg-black border-secondary text-white" id="nombreCliente" placeholder="Ej. Juan Pérez / Eventos Perú">
+                </div>
+                <div class="mb-3">
+                  <label for="tipoServicio" class="form-label text-light small">Servicio requerido</label>
+                  <select class="form-select bg-black border-secondary text-white" id="tipoServicio">
+                    <option selected>Alquiler - Paquete Acústico / Conferencia</option>
+                    <option>Alquiler - Paquete Fiesta / Recepción Pro</option>
+                    <option>Alquiler - Paquete Concierto / Estelar</option>
+                    <option>Mantenimiento / Reparación de equipo</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="fechaEvento" class="form-label text-light small">Fecha estimada y detalles</label>
+                  <textarea class="form-control bg-black border-secondary text-white" id="fechaEvento" rows="3" placeholder="Indica la fecha, lugar o la falla de tu equipo..."></textarea>
+                </div>
+              </form>
+            </div>
+            <div class="modal-footer border-secondary">
+              <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+              <button type="button" class="btn btn-warning fw-bold text-dark" data-bs-dismiss="modal">Enviar Solicitud</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-black text-secondary py-5 mt-5 border-top border-secondary">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <h5 class="text-warning fw-bold mb-2">🔊 CHASQUILLACTA</h5>
+            <p class="small mb-0">
+              Especialistas en ingeniería de sonido en vivo, alquiler de sistemas de audio profesional y reparación electrónica de equipos musicales.
+            </p>
+          </div>
+          <div class="col-12 col-md-6 text-md-end">
+            <p class="text-white fw-semibold mb-1">Contacto y Taller Técnico</p>
+            <p class="small mb-1">📍 Atención previa cita o coordinación</p>
+            <p class="small mb-0">📞 WhatsApp: +51 985350075 · contacto@chasquillacta.pe</p>
+          </div>
+        </div>
+        <hr class="border-secondary my-4">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small">
+          <p class="mb-1 mb-sm-0">&copy; 2026 <strong>CHASQUILLACTA</strong>. Todos los derechos reservados.</p>
+          <span>Sonido Profesional & Mantenimiento</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
